@@ -1,0 +1,10 @@
+torch
+sentence-transformers
+chromadb
+Pillow
+tqdm
+numpy
+PyMuPDF
+# git+https://github.com/openai/CLIP.git
+open_clip_torch
+# git+https://github.com.cnpmjs.org/openai/CLIP.git
