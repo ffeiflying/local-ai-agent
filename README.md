@@ -36,8 +36,8 @@
 
 ### 5.1 克隆仓库
 ```bash
-git clone https://github.com/ffeiflying/multimodal-ai-agent.git
-cd multimodal-ai-agent
+git clone https://github.com/ffeiflying/local-ai-agent.git
+cd local-ai-agent
 ```
 
 ### 5.2 创建虚拟环境
@@ -106,11 +106,11 @@ python main.py search_image "your_object" --top_k k_number
 ## 8. 运行效果展示(Demo Results)
 
 ### 8.1 论文语义搜索效果
-![论文语义搜索结果](assets/paper_search.png)
+![论文语义搜索结果](./assert/paper_search.png)
 ### 8.2 论文分类后目录结构
-![分类后目录结构](assets/folder_structure.png)
+![分类后目录结构](./assert/folder_structure.png)
 ### 8.3 论文批量整理效果
-![论文批量整理结果](assets/batch_papaer_organized.png)
+![论文批量整理结果](./assert/batch_paper_organized.png)
 ### 8.4 以文搜图效果
-![以文搜图结果](assets/image_search.png)
+![以文搜图结果](./assert/image_search.png)
 
